@@ -6,9 +6,8 @@
 
 ## 最新网址
 
-| | |
-|---|---|
 | 网站 | https://chunshuge.net |
+|---|---|
 | 备用网址 | https://chunshuge.com |
 | 发布页 | https://chunshuge.org |
 | TG 频道 | https://t.me/chunshuge |
