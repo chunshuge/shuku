@@ -11,6 +11,7 @@
 | 备用网址 | https://chunshuge.com |
 | 发布页 | https://chunshuge.org　https://chunshuge.cc　https://chunshuge.github.io |
 | TG 频道 | https://t.me/chunshuge |
+| 网址邮箱 | dizhi@chunshuge.com（发任意内容，自动回复最新网址） |
 | 邮箱 | contact@chunshuge.com |
 
 网站打不开，就试备用网址。换网址会在这里更新，建议收藏这一页。
