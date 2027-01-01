@@ -9,7 +9,7 @@
 | 网站 | https://chunshuge.net |
 |---|---|
 | 备用网址 | https://chunshuge.com |
-| 发布页 | https://chunshuge.org　https://chunshuge.cc |
+| 发布页 | https://chunshuge.org　https://chunshuge.cc　https://chunshuge.github.io |
 | TG 频道 | https://t.me/chunshuge |
 | 邮箱 | contact@chunshuge.com |
 
